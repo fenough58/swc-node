@@ -5,6 +5,7 @@
     "rootDir": ".",
     "outDir": "./lib"
   },
+  "references": [{ "path": "../register" }],
   "include": ["."],
   "exclude": ["lib"]
 }
