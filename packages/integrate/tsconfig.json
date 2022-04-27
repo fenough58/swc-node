@@ -1,0 +1,12 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "composite": true,
+    "rootDir": ".",
+    "outDir": "./lib",
+    "jsx": "react-jsx"
+  },
+  "include": ["."],
+  "files": ["./package.json"],
+  "exclude": ["lib"]
+}
