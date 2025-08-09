@@ -171,3 +171,9 @@ artifacts
 packages/core/index.js
 packages/core/index.d.ts
 packages/core/index.js.map
+.env
+.env.*
+*.pem
+*.p12
+*.pfx
+*.keystore
